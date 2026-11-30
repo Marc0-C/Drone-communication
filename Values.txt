@@ -1,0 +1,4 @@
+shutter for white tends to be below 6500, closer to 4500, shutter fro black tends to be above 6500 closet to 8500.
+squal for white tends to be around 110 and for black around 80
+
+coordinates: start locaiton is (0.84,0.67), the first edge the drone must go is (0.92, 0.99), next edge (1.97,1.1) and final location (1.93,0.74)
